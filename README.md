@@ -1,33 +1,74 @@
 # Image Processing, Computer Vision & Visualization
 
-A Python practice repository covering image visualization, interactive plotting, OpenCV-based image processing, and YOLO-oriented object-detection exercises.
+A Python learning and project repository containing image visualization, interactive plotting, OpenCV image-processing exercises, and YOLO-related object-detection practice.
 
-## Structure
-- `Matplotlib/matplotlib (1).py` — Matplotlib practice.
-- `Open Cv/` — OpenCV programs including `open_cv.py` and `fd1.py`–`fd6.py`.
-- `Plotly/plotly.ipynb` — interactive Plotly notebook.
-- `YOLO/y01.py`–`y12.py` — YOLO-related exercises.
+## Repository Map
+
+| Area | Location | Purpose |
+|---|---|---|
+| Matplotlib | [Matplotlib/](Matplotlib/) | Plotting and visualization practice |
+| OpenCV | [Open Cv/](Open%20Cv/) | Image-processing scripts and experiments |
+| Plotly | [Plotly/](Plotly/) | Interactive visualization notebook |
+| YOLO | [YOLO/](YOLO/) | Object-detection exercises |
 
 ## Technologies
-Python, NumPy, Matplotlib, Plotly, OpenCV, YOLO/Ultralytics tooling, and Jupyter Notebook.
 
-## Installation
-The existing project documentation identifies: `pip install numpy matplotlib plotly opencv-python ultralytics`
+Python, NumPy, Matplotlib, Plotly, OpenCV, Ultralytics/YOLO, and Jupyter Notebook.
 
-Individual exercises may require additional packages or local input/model files.
+## Setup
 
-## Running
-Example: `python "Open Cv/open_cv.py"`
+Use Python 3. Install the dependencies listed in [requirements.txt](requirements.txt):
 
-YOLO example: `python YOLO/y01.py`
+```bash
+git clone https://github.com/sruthilayaperla/Image-Processing.git
+cd Image-Processing
 
-Review each script before running it because exercises may expect images, videos, webcam access, or model files.
+python -m venv .venv
+
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+
+# macOS / Linux
+source .venv/bin/activate
+
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+## Running Examples
+
+Run an OpenCV exercise:
+
+```bash
+python "Open Cv/open_cv.py"
+```
+
+Open the Plotly notebook with Jupyter:
+
+```bash
+jupyter notebook "Plotly/plotly.ipynb"
+```
+
+A YOLO exercise can be started with:
+
+```bash
+python YOLO/y01.py
+```
+
+The scripts are individual exercises, not a single packaged application. Inspect the selected script before running it: some exercises may require an input image/video, webcam access, trained model weights, or additional configuration. Model files and media assets may need to be supplied separately.
+
+## Suggested Review Checklist
+
+- Confirm the input file or webcam source exists.
+- Check the expected image/video path and model-weight path.
+- Review package versions when an API changes.
+- Save example outputs and document the input used.
+- Record limitations; do not report detection accuracy unless it has been measured on a defined test set.
 
 ## Learning Path
-Python/NumPy → Matplotlib/Plotly → image processing → OpenCV → computer vision → YOLO/object detection.
 
-## Notes
-This is a collection of practical exercises rather than a single packaged application. No unsupported accuracy or performance metrics are claimed.
+Python and NumPy → visualization → image processing → OpenCV → object detection with YOLO.
 
 ## Author
+
 **Sruthi Laya Perla**
